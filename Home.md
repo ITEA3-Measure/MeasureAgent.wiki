@@ -1,4 +1,4 @@
 /!\ Documentation in construction
 
-* [Quick Start Guide](https://github.com/aabherve/measure-agent/wiki/Quick-Starte-Guide)
+* [Quick Start Guide](https://github.com/ITEA3-Measure/MeasureAgent.git)
 
