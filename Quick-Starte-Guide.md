@@ -1,11 +1,11 @@
 ## Build Application
 
-'''
+```
 > mkdir ./measure-agent
 > cd ./measure-agent
 > git clone https://github.com/ITEA3-Measure/MeasureAgent.git
 > mvn package
-'''
+```
 ## Configura Application
 An property file 
 
